@@ -1,0 +1,124 @@
+{
+  "users": [
+    {
+      "name": "varun mariswamy",
+      "age": "25",
+      "email": "varun@gmail.com",
+      "id": "9b27"
+    },
+    {
+      "id": "c3d4",
+      "name": "Anita desai M",
+      "age": "29",
+      "email": "anita.desai@example.com"
+    },
+    {
+      "id": "i1j2",
+      "name": "karthik reddy",
+      "age": "35",
+      "email": "karthik.reddy@example.com"
+    },
+    {
+      "id": "k3l4",
+      "name": "priya singh",
+      "age": "22",
+      "email": "priya.singh@example.com"
+    },
+    {
+      "id": "m5n6",
+      "name": "arjun mehta",
+      "age": "30",
+      "email": "arjun.mehta@example.com"
+    },
+    {
+      "id": "o7p8",
+      "name": "sneha patel",
+      "age": "26",
+      "email": "sneha.patel@example.com"
+    },
+    {
+      "id": "q9r1",
+      "name": "vivek nambiar",
+      "age": "32",
+      "email": "vivek.nambiar@example.com"
+    },
+    {
+      "id": "s2t3",
+      "name": "neha joshi",
+      "age": "28",
+      "email": "neha.joshi@example.com"
+    },
+    {
+      "id": "u4v5",
+      "name": "rohit verma",
+      "age": "24",
+      "email": "rohit.verma@example.com"
+    },
+    {
+      "id": "w6x7",
+      "name": "deepika rai",
+      "age": "31",
+      "email": "deepika.rai@example.com"
+    },
+    {
+      "id": "y8z9",
+      "name": "amit shah",
+      "age": "37",
+      "email": "amit.shah@example.com"
+    },
+    {
+      "id": "aa11",
+      "name": "lakshmi narayan",
+      "age": "39",
+      "email": "lakshmi.narayan@example.com"
+    },
+    {
+      "id": "bb22",
+      "name": "gautam kiran",
+      "age": "23",
+      "email": "gautam.kiran@example.com"
+    },
+    {
+      "id": "cc33",
+      "name": "reena george",
+      "age": "34",
+      "email": "reena.george@example.com"
+    },
+    {
+      "id": "dd44",
+      "name": "vishal kumar",
+      "age": "36",
+      "email": "vishal.kumar@example.com"
+    },
+    {
+      "id": "ee55",
+      "name": "manisha das",
+      "age": "27",
+      "email": "manisha.das@example.com"
+    },
+    {
+      "id": "ff66",
+      "name": "sagar pawar",
+      "age": "30",
+      "email": "sagar.pawar@example.com"
+    },
+    {
+      "id": "0007",
+      "name": "Soundarya",
+      "age": "25",
+      "email": "soundarya@gmail.com"
+    },
+    {
+      "id": "3c24",
+      "name": "Sudesh Gowda",
+      "age": "25",
+      "email": "sudesh@gmail.com"
+    },
+    {
+      "id": "c00a",
+      "name": "meena sharma",
+      "age": "33",
+      "email": "meena@gmail.com"
+    }
+  ]
+}
